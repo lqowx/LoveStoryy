@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Наша історія ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:sans-serif;
+background:#0f0f0f;
+color:white;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:50px;
+font-weight:900;
+}
+
+p{
+font-size:22px;
+max-width:600px;
+}
+
+.polaroid{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+transform:rotate(-4deg);
+margin:30px;
+animation:drop 1.5s ease;
+}
+
+.polaroid img{
+width:320px;
+display:block;
+border-radius:5px;
+}
+
+.caption{
+color:black;
+font-weight:700;
+margin-top:10px;
+}
+
+@keyframes drop{
+0%{
+transform:translateY(-200px) rotate(-15deg);
+opacity:0;
+}
+100%{
+transform:translateY(0) rotate(-4deg);
+opacity:1;
+}
+}
+
+.heart{
+font-size:70px;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.2)}
+100%{transform:scale(1)}
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+
+<h1>Катя ❤️</h1>
+
+<p>Наша історія</p>
+
+</section>
+
+<section>
+
+<div class="polaroid">
+
+<img src="photo.jpg">
+
+<div class="caption">
+Наш спогад разом
+</div>
+
+</div>
+
+<p>
+Ми почали зустрічатись  
+<strong>03.07.2024</strong>
+</p>
+
+<p>
+Ми разом вже  
+<strong>1 рік 8 місяців і 5 днів</strong>
+</p>
+
+</section>
+
+<section>
+
+<div class="heart">❤️</div>
+
+<h1>
+Катя, я тебе дуже люблю
+</h1>
+
+<p>
+Дякую що ти є в моєму житті
+</p>
+
+</section>
+
+</body>
+</html>
